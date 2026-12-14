@@ -1,0 +1,11 @@
+{
+  "name": "game-experience",
+  "private": true,
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
